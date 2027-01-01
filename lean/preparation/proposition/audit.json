@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "All subgroups of the trivial group consist of a single subgroup with one automorphism. Its value and that of the Klein group are unequal, so the distance set is never empty.",
+      "clause": "image",
+      "conclusion": "The set of positive distances to image values excludes the point itself. Its infimum is exactly the distance used in the displayed limit.",
+      "definitions": "Nat.card of MulAut H counts the full automorphism group of each subgroup H. The numerator sums these counts. The denominator is the cardinality of the group.",
+      "dependencies": "The expression uses Subgroup, MulAut and Nat.card with a locally bound group instance. Real finite-support summation agrees with the full sum on a finite group.",
+      "hypotheses": "Finiteness is explicit and a group has a positive order. The subtype bound is valid because the cyclic subgroups alone contribute the full group order.",
+      "nonvacuity": "A finite group of any size has a finite set of subgroups and every automorphism count is finite. The ambient real interval contains all the values under consideration.",
+      "quantifiers": "The image includes every type with a group structure and finite carrier. Every real point at least one is compared to the entire image.",
+      "scope_and_credit": "This is the original group image attributed to Tărnăuceanu. The explicit distance formula is in the later note and is not attributed to the source author.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty support fails the existential. A singleton and the entire index set are allowed. A table producing exactly the point being tested contributes zero irrespective of its multiplicity.",
+      "clause": "finite-sums",
+      "conclusion": "Nat.card gives the integer count. The real coefficient is one over two to the size times the number of all tables. The squared difference is multiplied by this coefficient and divided by the indicated power.",
+      "definitions": "A nonblank coordinate is some a. Membership in the support is equivalent to occurring as a value. The final implication enforces both closure of the support and multiplication preservation.",
+      "dependencies": "All option-valued functions and table subtypes have finite underlying carriers. No term in the root sequence calls the group image or the neighborhood predicate.",
+      "hypotheses": "The associative rule and both Latin conditions use every index. Support and image are equal nonempty finite sets, so the resulting self-map is automatically bijective.",
+      "nonvacuity": "Every positive size admits the addition table of a cyclic group. On each valid table the identity map on the full set contributes once and every arithmetic denominator is positive.",
+      "quantifiers": "For each positive cutoff, consider every size from one through the cutoff and all associative operations with both translations bijective. Each count concerns all functions into the option type.",
+      "scope_and_credit": "The finite sum criterion is the subsequent correction note. Its direct implementation was checked by enumerating the Latin squares through order five and two higher order examples.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The strict distance inequality excludes a point from witnessing itself. At the endpoint one the witnesses already lie in the real subspace, as required for the induced topology.",
+      "clause": "limit-criterion",
+      "conclusion": "The first conjunct gives the exact value of the root limit. The second identifies convergence to one with the original accumulation condition and excludes false positives.",
+      "definitions": "Real.rpow uses exponent one over the positive cutoff. Starting the index at zero and adding one visits all positive cutoffs. Both limits are statements of convergence at infinity.",
+      "dependencies": "Real infimum and filter convergence express the exact assertions without presupposing convergence. The written two-sided argument is independent of the illustrative low-value classification.",
+      "hypotheses": "The lower comparison fixes a single table of a different value and takes the root limit first. The uniform upper bound comes from counting at most n to the power n squared tables at order n.",
+      "nonvacuity": "The cyclic two-power examples approach three by strictly different values. Two distinct values exist globally, ensuring the infimum is always over nonempty data.",
+      "quantifiers": "Every real x at least one is tested. The criterion is compared in both directions with the existence of a distinct image value at each strictly positive radius.",
+      "scope_and_credit": "The answer is the full pointwise limit criterion. No membership algorithm terminating in finite time and no structural family description is asserted. The later note gives the written argument.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "84ff360e4449de3335f7c9fca3b0dcb0dcf36908bed5c7c8b351b23c11898f69",
+  "repository": "lean4human-staging/L4H-20270101-174334-0A98-StagingAccumulationCriterionForFiniteGroupGaussValues",
+  "reviewer_operation": "site-review-Khb3flZ2RC1OBFlTY5tSFvjQDRW_Nz6JTkl9fHDZZ_Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All finite groups and all points of the closed real ray are covered. The table expression fixes a single answer independently of the group image, and both the limiting value and the two directions of its equivalence to accumulation are required. The parenthetical closedness question is a separate catalog entry.",
+  "source_digest": "9b04bdbeb04093dd908d8f89f7c3d4bb8906a096b19b0ce9bdef442406e6450c",
+  "target_id": "proposition"
+}

@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "0d2a065b1540f0ea631f063155ec4135b0b07afa5632f074836e38084856ec0d",
-      "source": {
-        "revision": "aa65f5743f06d094827500c1e01e72c8103fd1c2",
-        "path": "README.md",
-        "sha256": "9b04bdbeb04093dd908d8f89f7c3d4bb8906a096b19b0ce9bdef442406e6450c",
-        "authors": [
-          "Marius Tărnăuceanu"
-        ],
-        "locator": "Page 10, Remark 3.4, main clause of the final sentence.",
-        "prior_credit": "Tărnăuceanu asked for the accumulation points. Rey Sanchez proved that three is an accumulation point. A later Lean4Human correction note by Codex (GPT-6) gives the finite sums and pointwise criterion without a claim of priority."
-      },
       "reading": {
         "en": {
           "statement": "For each finite group $G$ put $f(G)=|G|^{-1}\\sum_{H\\le G}|\\operatorname{Aut}(H)|$ and let $I$ be the set of all such values. For each real $x\\ge1$ define $d(x)=\\inf\\{|x-y|:y\\in I,\\ y\\ne x\\}$. Use the finite sums defined below. Prove\n$$\n\\lim_{N\\to\\infty} F_N(x)^{1/N}=\\frac{1}{1+d(x)^2}\n$$\nand prove that this limit equals one if and only if $x$ is an accumulation point of $I$. This specifies the full set by a pointwise analytic criterion. No finite decision procedure or rate of convergence is claimed.",
@@ -35,7 +23,43 @@
           "title": "预发布测试用题｜有限群高斯值的聚点判据",
           "value": "用同一个有限和序列给出全体聚点的判据，并恢复到全体异值的距离。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The count excludes the empty map, admits the trivial subgroup and includes the whole group. The natural root index is shifted by one. Distinct values exist even if the point is itself an image value.",
+        "correspondence": {
+          "conclusion": "The sequence of positive-index roots has a specified limit depending on the distance to distinct values. Convergence to one is equivalent to the punctured neighborhood condition for every permitted point.",
+          "correspondence": "The left side uses only indexed finite tables, vectors, counts and arithmetic operations followed by a limit. The group image occurs on the comparison side and in the stronger distance theorem.",
+          "definitions": "Each group value is the sum over subgroups of their numbers of automorphisms divided by group order. The finite sums use associative Latin squares and nonempty partial maps satisfying range equality and product preservation.",
+          "hypotheses": "All finite groups are allowed and all real arguments at least one are tested. Equal values contribute zero even when represented by many isomorphic or nonisomorphic groups.",
+          "reviewer": "site-review-Khb3flZ2RC1OBFlTY5tSFvjQDRW_Nz6JTkl9fHDZZ_Y",
+          "scope": "This gives a pointwise analytic criterion as permitted in the source manuscript. It asserts neither a convergence rate nor a finite decision procedure nor a structural parametrization of the derived set.",
+          "source_statement": "The main clause of the last sentence of Remark 3.4 on page ten asks for all accumulation points. This excludes the parenthetical question on closedness and discreteness. The original catalog permits an explicit membership criterion."
+        },
+        "dependencies": "The target uses Mathlib Nat.card, finite sums, real powers, infimum, filters and group constructs. The repository pins Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. The proof needs no classification of finite groups.",
+        "domains": "A positive table size n uses Fin n for entries and Option (Fin n) for a value or a blank. The group image and the point variable use Set.Ici at one in the real line.",
+        "evidence": {
+          "audit_sha256": "a16a3ec581f3278b46d4ac3e9a3387e52e03c21d8b3ec479d5ac4932be0b57a4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "84ff360e4449de3335f7c9fca3b0dcb0dcf36908bed5c7c8b351b23c11898f69"
+        },
+        "nonvacuity": "The trivial group and Klein four group give different values, one and five halves. The direct products of a cyclic two-power group with the order-two group produce distinct values converging to three.",
+        "preparer": "site-publication-aa65f5743f06d094827500c1e01e72c8103fd1c2",
+        "reviewer": "site-review-Khb3flZ2RC1OBFlTY5tSFvjQDRW_Nz6JTkl9fHDZZ_Y",
+        "source_sha256": "9b04bdbeb04093dd908d8f89f7c3d4bb8906a096b19b0ce9bdef442406e6450c",
+        "target_digest": "0d2a065b1540f0ea631f063155ec4135b0b07afa5632f074836e38084856ec0d"
+      },
+      "source": {
+        "authors": [
+          "Marius Tărnăuceanu"
+        ],
+        "locator": "Page 10, Remark 3.4, main clause of the final sentence.",
+        "path": "README.md",
+        "prior_credit": "Tărnăuceanu asked for the accumulation points. Rey Sanchez proved that three is an accumulation point. A later Lean4Human correction note by Codex (GPT-6) gives the finite sums and pointwise criterion without a claim of priority.",
+        "revision": "aa65f5743f06d094827500c1e01e72c8103fd1c2",
+        "sha256": "9b04bdbeb04093dd908d8f89f7c3d4bb8906a096b19b0ce9bdef442406e6450c"
+      },
+      "state": "ready",
+      "target_digest": "0d2a065b1540f0ea631f063155ec4135b0b07afa5632f074836e38084856ec0d"
     }
   }
 }
