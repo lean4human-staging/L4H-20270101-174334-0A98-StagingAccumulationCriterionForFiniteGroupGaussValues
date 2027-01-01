@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20270101-174334-0A98-StagingAccumulationCriterionForFiniteGroupGaussValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0d2a065b1540f0ea631f063155ec4135b0b07afa5632f074836e38084856ec0d",
+      "source": {
+        "revision": "aa65f5743f06d094827500c1e01e72c8103fd1c2",
+        "path": "README.md",
+        "sha256": "9b04bdbeb04093dd908d8f89f7c3d4bb8906a096b19b0ce9bdef442406e6450c",
+        "authors": [
+          "Marius Tărnăuceanu"
+        ],
+        "locator": "Page 10, Remark 3.4, main clause of the final sentence.",
+        "prior_credit": "Tărnăuceanu asked for the accumulation points. Rey Sanchez proved that three is an accumulation point. A later Lean4Human correction note by Codex (GPT-6) gives the finite sums and pointwise criterion without a claim of priority."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each finite group $G$ put $f(G)=|G|^{-1}\\sum_{H\\le G}|\\operatorname{Aut}(H)|$ and let $I$ be the set of all such values. For each real $x\\ge1$ define $d(x)=\\inf\\{|x-y|:y\\in I,\\ y\\ne x\\}$. Use the finite sums defined below. Prove\n$$\n\\lim_{N\\to\\infty} F_N(x)^{1/N}=\\frac{1}{1+d(x)^2}\n$$\nand prove that this limit equals one if and only if $x$ is an accumulation point of $I$. This specifies the full set by a pointwise analytic criterion. No finite decision procedure or rate of convergence is claimed.",
+          "title": "Staging test of a criterion for accumulation points of finite group Gauss values",
+          "value": "Specify every accumulation point by one sequence of finite sums and recover the distance to the set of distinct values."
+        },
+        "zh": {
+          "statement": "对每个有限群 $G$，取 $f(G)=|G|^{-1}\\sum_{H\\le G}|\\operatorname{Aut}(H)|$，记全体这样的值组成的集合为 $I$。对每个实数 $x\\ge1$，定义 $d(x)=\\inf\\{|x-y|:y\\in I,\\ y\\ne x\\}$。用下述有限和证明\n$$\n\\lim_{N\\to\\infty} F_N(x)^{1/N}=\\frac{1}{1+d(x)^2},\n$$\n并证明极限等于一当且仅当 $x$ 为 $I$ 的聚点。这给出了全体聚点的逐点解析判据，不主张有有限步判定程序或收敛速度估计。",
+          "title": "预发布测试用题｜有限群高斯值的聚点判据",
+          "value": "用同一个有限和序列给出全体聚点的判据，并恢复到全体异值的距离。"
+        }
+      }
+    }
+  }
 }
